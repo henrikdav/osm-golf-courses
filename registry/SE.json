@@ -1645,7 +1645,9 @@
    "osm": "relation/6846528"
   },
   "osm-se-0217": {
-   "keys": {},
+   "keys": {
+    "": "main"
+   },
    "lat": 57.984737,
    "lng": 14.418399,
    "name": "Gränna Golfklubb",
@@ -2758,8 +2760,8 @@
   },
   "osm-se-0357": {
    "keys": {},
-   "lat": 57.674334,
-   "lng": 14.669075,
+   "lat": 57.674319,
+   "lng": 14.669052,
    "name": "Nässjö Golfklubb",
    "osm": "way/171365455"
   },
