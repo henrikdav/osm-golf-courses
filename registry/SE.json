@@ -3392,9 +3392,11 @@
    "osm": "relation/4544346"
   },
   "osm-se-0439": {
-   "keys": {},
+   "keys": {
+    "": "main"
+   },
    "lat": 56.132717,
-   "lng": 13.671576,
+   "lng": 13.67161,
    "name": "Skyrups golfklubb",
    "osm": "way/36835326"
   },
