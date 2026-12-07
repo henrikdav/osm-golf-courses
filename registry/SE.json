@@ -589,7 +589,9 @@
    "osm": "way/615235048"
   },
   "osm-se-0076": {
-   "keys": {},
+   "keys": {
+    "": "main"
+   },
    "lat": 59.003442,
    "lng": 11.250805,
    "name": "Dynekilens Golfklubb",
@@ -2276,7 +2278,9 @@
    "osm": "relation/2270155"
   },
   "osm-se-0296": {
-   "keys": {},
+   "keys": {
+    "": "main"
+   },
    "lat": 59.337762,
    "lng": 14.139418,
    "name": "Kristinehamns golfklubb",
@@ -4217,7 +4221,14 @@
    "lng": 13.92614,
    "name": "Ystads golfklubb",
    "osm": "way/14039900"
+  },
+  "osm-se-0543": {
+   "keys": {},
+   "lat": 61.274227,
+   "lng": 12.896797,
+   "name": "Golf course",
+   "osm": "way/1589817276"
   }
  },
- "next": 543
+ "next": 544
 }
