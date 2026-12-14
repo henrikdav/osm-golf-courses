@@ -46,7 +46,7 @@
     "Albatrossen": "albatrossen"
    },
    "lat": 57.780675,
-   "lng": 11.949527,
+   "lng": 11.949552,
    "name": "Albatross Golf Klubb: Albatrossen",
    "osm": "way/1531425194"
   },
@@ -1352,7 +1352,7 @@
   },
   "osm-se-0176": {
    "keys": {},
-   "lat": 57.116427,
+   "lat": 57.116394,
    "lng": 12.466979,
    "name": "Golf course",
    "osm": "way/448926116"
@@ -4228,7 +4228,16 @@
    "lng": 12.896797,
    "name": "Golf course",
    "osm": "way/1589817276"
+  },
+  "osm-se-0544": {
+   "keys": {
+    "": "main"
+   },
+   "lat": 58.949888,
+   "lng": 11.162506,
+   "name": "Strømstad Golfklubb",
+   "osm": "way/124198356"
   }
  },
- "next": 544
+ "next": 545
 }
