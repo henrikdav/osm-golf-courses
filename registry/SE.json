@@ -60,7 +60,9 @@
    "osm": "relation/10420887"
   },
   "osm-se-0008": {
-   "keys": {},
+   "keys": {
+    "": "main"
+   },
    "lat": 58.003996,
    "lng": 12.18571,
    "name": "Ale Golfklubb",
@@ -244,7 +246,7 @@
     "Course 2": "course-2"
    },
    "lat": 56.428921,
-   "lng": 12.780532,
+   "lng": 12.786141,
    "name": "Båstad Golfklubb",
    "osm": "way/277451634"
   },
@@ -917,7 +919,9 @@
    "osm": "relation/10485592"
   },
   "osm-se-0118": {
-   "keys": {},
+   "keys": {
+    "": "main"
+   },
    "lat": 56.955602,
    "lng": 13.123576,
    "name": "Golf course",
@@ -1326,7 +1330,7 @@
    "keys": {},
    "lat": 58.095922,
    "lng": 14.407154,
-   "name": "Golf course",
+   "name": "Visingsö Links Golfklubb",
    "osm": "way/431490835"
   },
   "osm-se-0173": {
@@ -1916,7 +1920,7 @@
     "": "main"
    },
    "lat": 57.749167,
-   "lng": 11.882841,
+   "lng": 11.882707,
    "name": "Hisingens Golf Center",
    "osm": "way/43025671"
   },
@@ -1963,7 +1967,7 @@
    "keys": {
     "": "main"
    },
-   "lat": 57.540463,
+   "lat": 57.540434,
    "lng": 14.279438,
    "name": "Hooks Golfklubb",
    "osm": "way/104815012"
@@ -2363,7 +2367,9 @@
    "osm": "way/47050742"
   },
   "osm-se-0306": {
-   "keys": {},
+   "keys": {
+    "": "main"
+   },
    "lat": 58.238388,
    "lng": 15.673234,
    "name": "Landeryds Golfklubb - Vesterbybanan",
@@ -2919,8 +2925,8 @@
   },
   "osm-se-0378": {
    "keys": {},
-   "lat": 59.248364,
-   "lng": 15.218579,
+   "lat": 59.248339,
+   "lng": 15.218333,
    "name": "Örebro City Golf & Country Club - Gustavsviks",
    "osm": "relation/3507038"
   },
@@ -3852,7 +3858,7 @@
     "": "main"
    },
    "lat": 59.315599,
-   "lng": 17.761967,
+   "lng": 17.762119,
    "name": "Troxhammar Golfklubb",
    "osm": "way/315677445"
   },
@@ -4237,7 +4243,121 @@
    "lng": 11.162506,
    "name": "Strømstad Golfklubb",
    "osm": "way/124198356"
+  },
+  "osm-se-0545": {
+   "keys": {},
+   "lat": 61.325434,
+   "lng": 16.034222,
+   "name": "Alfta-Edsbyns Golfklubb",
+   "osm": "way/1595096588"
+  },
+  "osm-se-0546": {
+   "keys": {},
+   "lat": 64.155104,
+   "lng": 17.286231,
+   "name": "Åsele Golfklubb",
+   "osm": "way/1595388434"
+  },
+  "osm-se-0547": {
+   "keys": {},
+   "lat": 56.930901,
+   "lng": 12.434629,
+   "name": "Björnhults Golfklubb",
+   "osm": "way/1595102693"
+  },
+  "osm-se-0548": {
+   "keys": {},
+   "lat": 58.411147,
+   "lng": 11.53366,
+   "name": "Brastad Golfklubb",
+   "osm": "way/1595105767"
+  },
+  "osm-se-0549": {
+   "keys": {},
+   "lat": 56.894341,
+   "lng": 12.563962,
+   "name": "Falkenbergs Golfklubb",
+   "osm": "way/1595108481"
+  },
+  "osm-se-0550": {
+   "keys": {},
+   "lat": 59.028536,
+   "lng": 16.599673,
+   "name": "Flens Golfklubb",
+   "osm": "way/1595130816"
+  },
+  "osm-se-0551": {
+   "keys": {},
+   "lat": 65.006383,
+   "lng": 17.685944,
+   "name": "Gunnarns Golfklubb",
+   "osm": "way/1595133475"
+  },
+  "osm-se-0552": {
+   "keys": {},
+   "lat": 57.984952,
+   "lng": 15.520524,
+   "name": "Kinda Golfklubb",
+   "osm": "way/1595134890"
+  },
+  "osm-se-0553": {
+   "keys": {},
+   "lat": 67.858122,
+   "lng": 20.308722,
+   "name": "Kiruna Golfklubb",
+   "osm": "way/1595136548"
+  },
+  "osm-se-0554": {
+   "keys": {},
+   "lat": 58.308887,
+   "lng": 14.891648,
+   "name": "Östad Golf",
+   "osm": "way/1595540991"
+  },
+  "osm-se-0555": {
+   "keys": {},
+   "lat": 66.960645,
+   "lng": 19.798841,
+   "name": "Porjus Golfklubb",
+   "osm": "way/1595366264"
+  },
+  "osm-se-0556": {
+   "keys": {},
+   "lat": 63.913616,
+   "lng": 16.315739,
+   "name": "Rossöns Golfklubb",
+   "osm": "way/1595369470"
+  },
+  "osm-se-0557": {
+   "keys": {},
+   "lat": 61.146665,
+   "lng": 13.298807,
+   "name": "Sälenfjällens Golfklubb",
+   "osm": "way/1595378406"
+  },
+  "osm-se-0558": {
+   "keys": {
+    "": "main"
+   },
+   "lat": 57.709847,
+   "lng": 14.044694,
+   "name": "Skinnarebo Golf & Country Club",
+   "osm": "way/1595377524"
+  },
+  "osm-se-0559": {
+   "keys": {},
+   "lat": 56.426417,
+   "lng": 12.768956,
+   "name": "Sönnertorps Golfklubb",
+   "osm": "way/1595385861"
+  },
+  "osm-se-0560": {
+   "keys": {},
+   "lat": 59.190997,
+   "lng": 17.561579,
+   "name": "Wasa Golf",
+   "osm": "relation/23127066"
   }
  },
- "next": 545
+ "next": 561
 }
